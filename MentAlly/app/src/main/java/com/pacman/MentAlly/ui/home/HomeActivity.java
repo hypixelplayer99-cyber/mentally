@@ -39,18 +39,16 @@ public class HomeActivity extends MainActivity {
 
         WallpaperFragment w = new WallpaperFragment();
         this.theme = w.theme;
-        getLayoutInflater().inflate(R.layout.wallpaperlayout, contentFrameLayout);
 
-        quoteAnimation();
         if (this.theme != -1) {
             getLayoutInflater().inflate(R.layout.wallpaperlayout, contentFrameLayout);
             AppCompatImageView view = findViewById(R.id.imageView);
             view.setImageResource(this.theme);
-        }
-        else{
+        } else {
             getLayoutInflater().inflate(R.layout.defaultwallpaperlayout, contentFrameLayout);
-
         }
+
+        quoteAnimation();
     }
     public void quoteAnimation(){
         quote = (TextView) findViewById(R.id.motivational_quote);

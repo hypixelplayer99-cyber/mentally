@@ -1,9 +1,9 @@
 package com.pacman.MentAlly.ui.menu;
 
 
-public class image {
+public class Image {
     int image;
-    public image(int image){
+    public Image(int image){
         this.image=image;
 
     }
