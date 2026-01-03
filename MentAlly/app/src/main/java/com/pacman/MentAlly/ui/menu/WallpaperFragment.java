@@ -27,7 +27,7 @@ import java.util.ArrayList;
 
 public class WallpaperFragment extends Fragment {
 
-    private ArrayList<image> image = new ArrayList<>();
+    private ArrayList<Image> image = new ArrayList<>();
     private static final int NUM_COLUMNS = 2;
     public static int theme = -1;
     Button d;
@@ -52,47 +52,47 @@ public class WallpaperFragment extends Fragment {
     private void getImages(View root){
         Log.d("tag", "initImageBitmaps: preparing bitmaps.");
 
-        image.add(new image(R.drawable.wallpaper1));
-        image.add(new image(R.drawable.wallpaper2));
-        image.add(new image(R.drawable.wallpaper3));
-        image.add(new image(R.drawable.wallpaper4));
-        image.add(new image(R.drawable.wallpaper5));
-        image.add(new image(R.drawable.wallpaper6));
-        image.add(new image(R.drawable.wallpaper7));
-        image.add(new image(R.drawable.wallpaper8));
-        image.add(new image(R.drawable.wallpaper9));
-        image.add(new image(R.drawable.wallpaper10));
-        image.add(new image(R.drawable.wallpaper11));
-        image.add(new image(R.drawable.wallpaper12));
-        image.add(new image(R.drawable.wallpaper13));
-        image.add(new image(R.drawable.wallpaper14));
-        image.add(new image(R.drawable.wallpaper15));
-        image.add(new image(R.drawable.wallpaper16));
-        image.add(new image(R.drawable.wallpaper17));
-        image.add(new image(R.drawable.wallpaper18));
-        image.add(new image(R.drawable.wallpaper19));
-        image.add(new image(R.drawable.wallpaper20));
-        image.add(new image(R.drawable.wallpaper21));
-        image.add(new image(R.drawable.wallpaper22));
-        image.add(new image(R.drawable.wallpaper23));
-        image.add(new image(R.drawable.wallpaper24));
-        image.add(new image(R.drawable.wallpaper25));
-        image.add(new image(R.drawable.wallpaper26));
-        image.add(new image(R.drawable.wallpaper27));
-        image.add(new image(R.drawable.wallpaper28));
-        image.add(new image(R.drawable.wallpaper29));
-        image.add(new image(R.drawable.wallpaper30));
-        image.add(new image(R.drawable.wallpaper31));
-        image.add(new image(R.drawable.wallpaper32));
-        image.add(new image(R.drawable.wallpaper33));
-        image.add(new image(R.drawable.wallpaper34));
-        image.add(new image(R.drawable.wallpaper35));
-        image.add(new image(R.drawable.wallpaper36));
-        image.add(new image(R.drawable.wallpaper37));
-        image.add(new image(R.drawable.wallpaper38));
-        image.add(new image(R.drawable.wallpaper39));
-        image.add(new image(R.drawable.wallpaper40));
-        image.add(new image(R.drawable.wallpaper41));
+        image.add(new Image(R.drawable.wallpaper1));
+        image.add(new Image(R.drawable.wallpaper2));
+        image.add(new Image(R.drawable.wallpaper3));
+        image.add(new Image(R.drawable.wallpaper4));
+        image.add(new Image(R.drawable.wallpaper5));
+        image.add(new Image(R.drawable.wallpaper6));
+        image.add(new Image(R.drawable.wallpaper7));
+        image.add(new Image(R.drawable.wallpaper8));
+        image.add(new Image(R.drawable.wallpaper9));
+        image.add(new Image(R.drawable.wallpaper10));
+        image.add(new Image(R.drawable.wallpaper11));
+        image.add(new Image(R.drawable.wallpaper12));
+        image.add(new Image(R.drawable.wallpaper13));
+        image.add(new Image(R.drawable.wallpaper14));
+        image.add(new Image(R.drawable.wallpaper15));
+        image.add(new Image(R.drawable.wallpaper16));
+        image.add(new Image(R.drawable.wallpaper17));
+        image.add(new Image(R.drawable.wallpaper18));
+        image.add(new Image(R.drawable.wallpaper19));
+        image.add(new Image(R.drawable.wallpaper20));
+        image.add(new Image(R.drawable.wallpaper21));
+        image.add(new Image(R.drawable.wallpaper22));
+        image.add(new Image(R.drawable.wallpaper23));
+        image.add(new Image(R.drawable.wallpaper24));
+        image.add(new Image(R.drawable.wallpaper25));
+        image.add(new Image(R.drawable.wallpaper26));
+        image.add(new Image(R.drawable.wallpaper27));
+        image.add(new Image(R.drawable.wallpaper28));
+        image.add(new Image(R.drawable.wallpaper29));
+        image.add(new Image(R.drawable.wallpaper30));
+        image.add(new Image(R.drawable.wallpaper31));
+        image.add(new Image(R.drawable.wallpaper32));
+        image.add(new Image(R.drawable.wallpaper33));
+        image.add(new Image(R.drawable.wallpaper34));
+        image.add(new Image(R.drawable.wallpaper35));
+        image.add(new Image(R.drawable.wallpaper36));
+        image.add(new Image(R.drawable.wallpaper37));
+        image.add(new Image(R.drawable.wallpaper38));
+        image.add(new Image(R.drawable.wallpaper39));
+        image.add(new Image(R.drawable.wallpaper40));
+        image.add(new Image(R.drawable.wallpaper41));
 
 
         System.out.println(image);
@@ -114,10 +114,10 @@ public class WallpaperFragment extends Fragment {
     class RecyclerViewAdapter extends RecyclerView.Adapter<RecyclerViewAdapter.ViewHolder> {
 
         //vars
-        private ArrayList<image> image;
+        private ArrayList<Image> image;
         private Context mContext;
 
-        public RecyclerViewAdapter(Context context, ArrayList<image> image) {
+        public RecyclerViewAdapter(Context context, ArrayList<Image> image) {
             this.image= image;
             this.mContext = context;
         }

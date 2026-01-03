@@ -205,4 +205,6 @@ public class RegisterActivity extends AppCompatActivity implements View.OnClickL
         String welcome = "Welcome " + user.getEmail() + "!";
         Toast.makeText(getApplicationContext(), welcome, Toast.LENGTH_LONG).show();
         Intent i = new Intent(getApplicationContext(), HomeActivity.class);
-        startActivity(
+        startActivity(i);
+    }
+}
